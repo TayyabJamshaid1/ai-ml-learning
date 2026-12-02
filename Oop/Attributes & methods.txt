@@ -4,7 +4,7 @@ attributes can be used by two categories
 1-Class attributes
 Aisy attributes jisy class khud own krti ha,jo sab objects k liye accessible/common huty ha
 
-Example:
+ Example:
 class Student:
       college_name="Shalimar College"
       #parameterized Constructor

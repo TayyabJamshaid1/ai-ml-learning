@@ -1,4 +1,4 @@
-Preorder traversal (pre means root is first)
+=>Preorder traversal (pre means root is first)
 First of all go to your parent root,then traverse the whole left node and then traverse the whole right node.Once we visit the root,then we move to left node ,after whole traversal, move to right node
 parent(root) ===> left traverse whole ===> right traverse whole
 
@@ -8,19 +8,19 @@ You can say ,it is a kind of recursion
 
 ----------------
 
-In order traversal: (in means ,root is in the center)
+=>In order traversal: (in means ,root is in the center)
 First we have to traverse the left sub tree,then we will go to the root,then we will traverse the right sub tree
 
  left traverse whole ===>root ===> right traverse whole
  
 ----------------------------
 
-Post order traversal: (post means ,root is in the right)
+=>Post order traversal: (post means ,root is in the right)
 
 First we have to traverse the left sub tree,then we will traverse the right sub tree,then we will go to the root
  left traverse whole ===>  right traverse whole ===> root 
  
  ------------------------------
- Level traversal:
+ =>Level traversal:
  
- We have to traverse level by level
+ We have to traverse level by level,one by one 
