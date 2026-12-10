@@ -1,0 +1,13 @@
+var postorderTraversal = function(root) {
+    if ( !root) return []
+    let curr=root;
+    let s1=[curr],s2=[]
+     while(s1.length){
+       curr=s1.pop()
+       curr.val && s2.push(curr.val)
+       curr.left && s1.push(curr.left)
+       curr.right && s1.push(curr.right)
+
+     }   
+     return s2.reverse()
+};
