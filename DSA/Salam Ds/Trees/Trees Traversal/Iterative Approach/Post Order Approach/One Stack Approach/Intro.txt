@@ -1,0 +1,18 @@
+var postorderTraversal = function(root) {
+    if ( !root) return []
+ let curr=root,stack=[],ans=[],lastVisited=null,peekNode=null;
+ while(stack.length>0 || curr){
+    while(curr){
+        stack.push(curr)
+        curr=curr.left
+    }
+    peekNode=stack[stack.length-1]
+    if (peekNode.right && peekNode.right!=lastVisited){
+        curr=peekNode.right
+    }else{
+        ans.push(peekNode.val)
+        lastVisited=stack.pop()
+    }
+ }
+ return ans
+};
