@@ -1,0 +1,7 @@
+In dfs,we first go in deep and then back track,then go to the other branch and again going in deep and then backtrack etc.Thats how the dfs works.(depth first,breath later)
+In bfs,you go level by level(Breath first,depth later)
+
+Imp:Bfs uses a quene data structure while dfs uses a stack data structures.Why dfs uses stack and bfs uses quenes?The reason is below
+DFS (Depth-First Search) uses a Stack (LIFO): It explores one path as deeply as possible before coming back. Stack helps remember where to return.
+
+- BFS (Breadth-First Search) uses a Queue (FIFO): It explores all nearby nodes level by level. Queue helps process nodes in the order they were discovered.
