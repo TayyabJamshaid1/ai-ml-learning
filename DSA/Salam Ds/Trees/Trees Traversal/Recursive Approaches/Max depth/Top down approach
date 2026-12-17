@@ -1,0 +1,12 @@
+var maxDepth = function(root) {
+    if (!root) return 0;
+    let maxdepth=0;
+    function traverse(curr,level){
+maxdepth=Math.max(maxdepth,level)
+curr.left && traverse(curr.left,level+1)
+curr.right && traverse(curr.right,level+1)
+
+    }
+    traverse(root,1)
+    return maxdepth;
+};
