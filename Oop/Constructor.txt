@@ -1,6 +1,5 @@
 Constructor:
 All classes have a function called __init__(), which is always executed when the object is being initiated (Jab b class ko use kr k koi object bnao gy,tu automatically Constructor function us object k liye call hu jaiy ga)
-
 =>Constructor allways take a  default parameter "self",jab b koi object bnta ha tu ye "self" usi object ko point out kr rha huta ha or ye can also say self k andr us object ka reference huta ha
 
 Example:

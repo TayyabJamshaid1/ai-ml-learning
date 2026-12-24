@@ -13,7 +13,7 @@ print(s1.name)
 ----------------------------------------------------------------------------------------
 Note: Instance attributes take preference over class attributes during assignment & retrieval.
 
-class Student:   #class name should be capital
+class Student:   #class name should allways be capital
      studentName="Tayyab"  #Class attribute with same name "studentName"
 
 s1=Student()
