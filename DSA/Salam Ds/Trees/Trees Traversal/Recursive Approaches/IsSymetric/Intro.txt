@@ -1,0 +1,12 @@
+var isSymmetric = function(root) {
+    
+    let isMirror=(a,b)=>{
+        if (!a && !b) return true;//it means we are on a last level/root where both the branches are end
+        if (!a || !b) return false;//1 is avaiable ,1 is not,it means it is not a mirror
+        return a.val==b.val &&
+        isMirror(a.left,b.right) &&
+        isMirror(a.right,b.left)
+
+    }
+    return isMirror(root.left,root.right)
+};
