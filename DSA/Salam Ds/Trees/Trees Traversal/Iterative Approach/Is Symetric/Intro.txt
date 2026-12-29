@@ -1,0 +1,15 @@
+var isSymmetric = function(root) {
+    let q=[root.left,root.right]
+    while(q.length){
+        let q1=q.shift()
+        let q2=q.shift()
+        if (!q1 && !q2) continue;//it means it is on last level/root,leave it
+        if (!q1 || !q2) return false; //if 1 root avaiable and other is not,it means it is not a mirror,return false
+        if (q1.val!==q2.val) return false; //if both root values are different,it means it is not a mirror,return false
+
+        q.push(q1.left,q2.right)
+        q.push(q1.right,q2.left)
+
+    }
+  return true  
+};
