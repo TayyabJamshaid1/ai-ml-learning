@@ -1,0 +1,13 @@
+var diameterOfBinaryTree = function(root) {
+    let maxDiameter=0;
+    let maxDiameterCalculation=(curr)=>{
+        if (!curr) return 0;
+        let leftHeight=maxDiameterCalculation(curr.left);
+        let rightHeight=maxDiameterCalculation(curr.right);
+        let currDiameter=leftHeight+rightHeight;
+        maxDiameter=Math.max(maxDiameter,currDiameter)
+        return 1+Math.max(leftHeight,rightHeight)
+    }
+    maxDiameterCalculation(root)
+    return maxDiameter;
+};
